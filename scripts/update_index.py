@@ -63,15 +63,23 @@ def update(base,fetch=collect):
     old_date,archive,official=catalog_decode((base/CATALOG).read_bytes())
     known3={model for name,model in official if '_3.' in name and device_model(name)}
     known4={model for name,model in official if '_4.' in name and device_model(name)}
-    rows,changes,failed=fetch(os.environ.get('IKUAI_INDEX_GATEWAY',''),known3,known4)
+    rows,changes,failed,health=fetch(os.environ.get('IKUAI_INDEX_GATEWAY',''),known3,known4)
     if not rows:
         raise RuntimeError('All official queries failed; existing index preserved.')
+    # Refuse to report success for a family that the catalog already tracks but
+    # no source returned this run: that is how 4.x went silent for two weeks.
+    for major in ('3','4'):
+        tracked=any('_'+major+'.' in name for name,_ in official)
+        if tracked and not health.get(major):
+            raise RuntimeError(f'{major}.x sources all failed this run; failing the job instead of '
+                               'committing nothing. Check IKUAI_INDEX_GATEWAY and devapi manifests.')
     excluded=excluded_downloads(base)
     union={row for row in official|rows if row[0].casefold() not in excluded}
     history=base/CHANGELOG
     text=with_manifest_notes(history.read_text(encoding='utf-8') if history.exists() else '',changes)
     if changes or history.exists():validate(text)
     print('New official files:',len(union)-len(official))
+    print('Source health:',health,'failed:',failed)
     write(base/CATALOG,catalog_encode(day() if union!=official else old_date,archive,union))
     for p,content in version_lines(archive,union,notes_only(base)).items():write(base/p,content)
     if changes or history.exists():write(history,text.encode('utf-8'))

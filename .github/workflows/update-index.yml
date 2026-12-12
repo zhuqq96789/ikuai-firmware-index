@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 160
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Update and validate firmware index and release notes
         id: catalog
         env:
@@ -27,6 +27,7 @@ jobs:
           python3 scripts/update_index.py
           python3 scripts/update_index.py --check
       - name: Back up indexed original firmware to Releases
+        if: ${{ !cancelled() && steps.catalog.outcome == 'success' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
           IKUAI_INDEX_GATEWAY: ${{ secrets.IKUAI_INDEX_GATEWAY }}
@@ -42,6 +43,7 @@ jobs:
             git add -- data/release-archive.json
           fi
           if git diff --cached --quiet; then
+            echo "No index change since $(python3 -c "import json;print(json.load(open('data/catalog.json'))['date'])")"
             exit 0
           fi
           git config user.name 'github-actions[bot]'

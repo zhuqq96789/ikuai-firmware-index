@@ -33,7 +33,14 @@ def catalog(root=ROOT):
     return entries
 
 
+CHANNEL = re.compile(r'_(beta|alpha)_',re.I)
+
+
 def public_url(name):
+    # 测试版只在官方升级通道分发：patch.ikuai8.com 的两条固定路径实测对
+    # 4.0.319_beta 返回 404，拼了只会白跑一次 HEAD，并让 pending 语义变得含糊。
+    if CHANNEL.search(name):
+        return ''
     model = device_model(name)
     if model:
         return OFFICIAL+'firmware/'+name.split('_')[0]+'/'+name if '_3.' in name else ''

@@ -1,8 +1,8 @@
 # 爱快固件版本索引
 
-[打开爱快固件库网页](https://zsz520.github.io/ikuai-firmware-index/) · 按型号、版本和格式查找固件。
+[打开爱快固件库网页](https://zsz520.github.io/ikuai-firmware-index/) · 按型号、分支、通道和格式查找固件。网页支持 `正式版 / Beta / Alpha` 通道筛选，通道标记取自官方文件名本身的 `beta` / `alpha` 段。
 
-每行一个 `版本_Build日期`，新版在前。同一版本的不同 Build 分开记录。
+每行一个 `版本_Build日期`，新版在前。同一版本的不同 Build 分开记录，Beta 与 Alpha 的 Build 同样入列表（列表按 Build 排序，不代表已发布正式版）。
 
 | x86 | 3.x | 4.x |
 | --- | --- | --- |
@@ -17,7 +17,7 @@
 
 [官方历史更新日志](official-history.md)只列版本和更新正文，每个 Build 一节，新增记录置顶。
 
-索引中能取得并校验的原始固件都会备份到 [Releases](https://github.com/zsz520/ikuai-firmware-index/releases)。网页优先给出官方链接，并提供项目归档作为备用。
+索引中能取得并校验的原始固件都会备份到 [Releases](https://github.com/zsz520/ikuai-firmware-index/releases)。网页优先给出官方链接，并提供项目归档作为备用。测试版（Beta / Alpha）不在 `patch.ikuai8.com` 的固定路径分发，网页因此只给归档下载或爱快官网入口，不会拼出失效直链。
 
 官网日志：[免费版](https://www.ikuai8.com/index.php?option=com_content&view=article&id=331) · [企业版](https://www.ikuai8.com/index.php?option=com_content&view=article&id=447)
 

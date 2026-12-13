@@ -7,8 +7,10 @@ PROJECTS=('LucienShui/ikuai-firmware','LOVECHEN/ikuai-release','shiniuniu/ikuai-
           'iKuaiPatch/firmware_archive','bikefly/ikuaifw')
 LUC,LOVE,SHINI,PATCH,BIKE=PROJECTS
 RAW_PROJECTS=(PATCH,BIKE)
-DEVICE=re.compile(r'(?P<folder>IK-[A-Za-z0-9-]+)_sysupgrade_(?P<version>[34]\.\d+\.\d+)_Build\d{12}\.bin')
-PC=re.compile(r'iKuai8_x(?:32|64)_[34]\.\d+\.\d+_(?:beta_)?(?:Enterprise_)?(?:beta_)?Buil(?:d)?\d{11,12}\.(?:bin|iso)',re.I)
+# 通道标记（beta/alpha）在机型固件里出现在版本与 Build 之间，在 x86 固件里可能出现在
+# Enterprise_ 前后两侧，两者都按可选段处理。
+DEVICE=re.compile(r'(?P<folder>IK-[A-Za-z0-9-]+)_sysupgrade_(?P<version>[34]\.\d+\.\d+)(?:_(?P<channel>(?i:beta|alpha)))?_Build\d{12}\.bin')
+PC=re.compile(r'iKuai8_x(?:32|64)_[34]\.\d+\.\d+_(?:(?i:beta|alpha)_)?(?:Enterprise_)?(?:(?i:beta|alpha)_)?Buil(?:d)?\d{11,12}\.(?:bin|iso)',re.I)
 SHA=re.compile(r'[a-f0-9]{64}')
 SLUG=r'[A-Za-z0-9][A-Za-z0-9._-]{0,180}'
 GIT_PATH=rf'[a-f0-9]{{40}}/(?:{SLUG}/)*{SLUG}'

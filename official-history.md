@@ -1,5 +1,48 @@
 # 爱快官方历史更新日志
 
+## 4.0.319 · Build202612081617
+
+<!-- ikuai-sources:[["企业版","fa6df49dc6976ce3cf2bf19f8bdaed137b2168ba3aac1837cb84950e382757d4","### 爱快 4.0.319 Build{build}（ALPHA）","来源：官方 4.x 版本接口"]] -->
+
+> 新增：<br>
+> 1、IPTV 透传支持多输出口组；<br>
+> 2、路由对象分组的引用信息支持点击查看抽屉详情及相关跳转；<br>
+> 3、认证账号管理新增筛选功能；<br>
+> 4、ACL、端口分流、应用协议控制、协议分流新增匹配数展示；<br>
+> 5、PC 端支持暗夜模式。<br>
+> 优化：<br>
+> 1、部分带有优先级策略支持拖拽操作；<br>
+> 2、网速设置新增拖拽设置模式；<br>
+> 3、部分已知问题修复。
+<!-- /ikuai-sources -->
+
+
+## 4.0.319 · Build202612081615
+
+<!-- ikuai-sources:[["免费版","2535bed11a39a6f34c2e6f9d14526c8cc9dedbcc5196fbb4cc67ab0a210de15f","### 爱快 4.0.319 Build{build}（ALPHA）","来源：官方 4.x 版本接口"]] -->
+
+> 新增：<br>
+> 1、IPTV 透传支持多输出口组；<br>
+> 2、路由对象分组的引用信息支持点击查看抽屉详情及相关跳转；<br>
+> 3、认证账号管理新增筛选功能；<br>
+> 4、ACL、端口分流、应用协议控制、协议分流新增匹配数展示；<br>
+> 5、PC 端支持暗夜模式。<br>
+> 优化：<br>
+> 1、部分带有优先级策略支持拖拽操作；<br>
+> 2、网速设置新增拖拽设置模式；<br>
+> 3、部分已知问题修复。
+<!-- /ikuai-sources -->
+
+
+## 4.0.222 · Build202605191449
+
+<!-- ikuai-sources:[["官方设备","812631c0b8e3603f4d13a637b5d269c24e722e597e3f06135c168b7a2b5c38cd","### M5S 4.0.222 Build{build}（BETA）","来源：官方 4.x 版本接口"]] -->
+
+> 新增<br>
+> NAT规则-自动NAT改为默认开启
+<!-- /ikuai-sources -->
+
+
 ## 4.0.319 · Build202612081427
 
 <!-- ikuai-sources:[["免费版","d3c3fab700c6574977b680ac1c9936fd563983c4f2feabfa3996d6b71020263c","### 爱快 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"]] -->
@@ -19,7 +62,7 @@
 
 ## 4.0.319 · Build202612081426
 
-<!-- ikuai-sources:[["企业版","d2e3d4f268d6b386c3f8453c3f7cdc3f8cb99649c4872ab4ecfc0fc06d54b098","### 爱快 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"]] -->
+<!-- ikuai-sources:[["企业版","d2e3d4f268d6b386c3f8453c3f7cdc3f8cb99649c4872ab4ecfc0fc06d54b098","### 爱快 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","26b226398dd51e01f740007ca4daee1eef2ce34927c0f684b067b62f4de90293","### A100-P 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","743c3584c2eb816f174dc6564d6c4b2814d4eba8040c34814fa7ff3bf639d17b","### Q3000 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","746a54359f064de5d3b7e502500f53a80d74aed47a9924ab9d251dbd273bbd9f","### M08 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","87624148e2f8b36461e417c32ee6087f06c8199fb109f158478f5fc53ef85d3d","### M60 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","8c39bf5c0248235318fdaa074a1a64747e82f6fd0ceef5fa8cf35ff57ed87e88","### Q6000 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","a0026d3e49bb1c7da0689cbf9ed4e445519b476cf4312ab96bce52a36120bb96","### Q3S 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","bc7eeae9f715351c8bacdd44bd1f3cde6f52adf619bd1e3ba3175b09e5922706","### A50-P 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","bf245ad5bf81aff6b1557569bc6f6459ea525ffbc866218257e8932fe3fd09c2","### A160 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","cc000dc7a60155924dee013f9b86f4a5f4fdda60311b4304405cbebe727cf953","### M100 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","cde40e701fdd6006134d582a64e21b1631ecf1f11e9ab402e9d66b8804172a79","### A50X-P 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","d389233aeb7daf415a84848faa6c9e6282ecc09f417b102171e29ac8777c88ad","### A50 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","dd84102c0316e098d8a053094c670291f2525a21c0f2377404c7cc381136be12","### C3000 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","e17040c310e04b923d3b6d4bc68b51b097aed7b7727bf4edb2f7cfb1f824f7f9","### M10S 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","f2fc68db81c85b0dc0099b6968f6af14311df80a57003e3cd810440bcf173190","### M200 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","f84da3ec6f7e5c1c691a499f285510cf57715cfc95081b8a0808630e785dd65f","### M360X 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","fb3b4fb6bd3a63e8b4af6f1f65c3114aba0f130e075a3b5a39c757b1dfbd8eca","### Y6000G-PRO 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"],["官方设备","fd809681f90d86a4ca46caf0ce7b4cfd8064807865bec3662a60aed17f76cd40","### Y3000G-PRO 4.0.319 Build{build}（BETA）","来源：官方 4.x 版本接口"]] -->
 
 > 新增：<br>
 > 1、IPTV 透传支持多输出口组；<br>
@@ -47,7 +90,7 @@
 
 ## 4.0.318 · Build202611301429
 
-<!-- ikuai-sources:[["企业版","3a41495626b3369fb6ad8ed1690088f340fe9a06f203e50e49b97ea8329857a0","### 爱快 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","04a43416fa8cf3f300a59f77b6f33f927fb6ec98ddf0b0db55021b91f9d3cb09","### A50 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","0de47702015ed703d6855bfbb67c8834479337236ed9510809ab157dcade84e7","### A50-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","16dfedd277238df65975ade1f396f9fa99c93f64ca40de16ad836a105da7afdf","### M60 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","293f71e8f4e1f245c94f8811d0b3ba47714852d3f2a521e9d32fcd8b0334e4f5","### M08 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","37c6518ce4bf46f4f4d0e06f09f1f46fec416a192e0201f558337583e9dccb94","### M360X 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","456be6aea79a2f42abd0e240b3d9efbaa0fd1988a05efe3783ae5bc82d411b7e","### Y6000G-PRO 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","5a3f3d6a352163a7fd54a82126835bfecb7184623554ca966ee8568c6e78895e","### A100-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","74449bf62d77d70f46046edba084561c55705551c5bad89f01cb4140173b50ee","### M200 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","9aba6ac8f575939702d456a59b22c974cd5fd44cedc771cefb30deec3601607a","### A160 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","b04f237e6b13e8c2585db214609f9892f1e5f730698e5d1e4f243150380e38cf","### C3000 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","dba8a561bdab3f4bfc94ac789348caa83ef95f6154f89920403dad734bf76dc3","### M100 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","dddf382b37f79d6db2acb6cba762e3e642bb1f3dd8bb04c8d170dd0368a30266","### A50X-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","edb60700c9f7a9b330bf9a7d5302d114739b70386836bc882b988d01e49afb4b","### M10S 4.0.318 Build{build}","来源：官方 4.x 版本接口"]] -->
+<!-- ikuai-sources:[["企业版","3a41495626b3369fb6ad8ed1690088f340fe9a06f203e50e49b97ea8329857a0","### 爱快 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","04a43416fa8cf3f300a59f77b6f33f927fb6ec98ddf0b0db55021b91f9d3cb09","### A50 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","0de47702015ed703d6855bfbb67c8834479337236ed9510809ab157dcade84e7","### A50-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","16dfedd277238df65975ade1f396f9fa99c93f64ca40de16ad836a105da7afdf","### M60 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","293f71e8f4e1f245c94f8811d0b3ba47714852d3f2a521e9d32fcd8b0334e4f5","### M08 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","37c6518ce4bf46f4f4d0e06f09f1f46fec416a192e0201f558337583e9dccb94","### M360X 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","415630ce5760c0f00fff3afd53932f37e943c9410a29cc4061f5f1ba473741cd","### Y6000G-PRO 4.0.318 Build{build}（ALPHA）","来源：官方 4.x 版本接口"],["官方设备","5a3f3d6a352163a7fd54a82126835bfecb7184623554ca966ee8568c6e78895e","### A100-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","74449bf62d77d70f46046edba084561c55705551c5bad89f01cb4140173b50ee","### M200 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","9aba6ac8f575939702d456a59b22c974cd5fd44cedc771cefb30deec3601607a","### A160 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","b04f237e6b13e8c2585db214609f9892f1e5f730698e5d1e4f243150380e38cf","### C3000 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","dba8a561bdab3f4bfc94ac789348caa83ef95f6154f89920403dad734bf76dc3","### M100 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","dddf382b37f79d6db2acb6cba762e3e642bb1f3dd8bb04c8d170dd0368a30266","### A50X-P 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","edb60700c9f7a9b330bf9a7d5302d114739b70386836bc882b988d01e49afb4b","### M10S 4.0.318 Build{build}","来源：官方 4.x 版本接口"]] -->
 
 > 优化：<br>
 > 1、提升系统整体安全性，对系统进行全面的安全优化；<br>
@@ -55,7 +98,7 @@
 > 3、修复部分已知问题。
 <!-- /ikuai-sources -->
 
-<!-- ikuai-sources:[["官方设备","1f3e00cf1a8f821b2446ca7ff231a1815ae476b686c05f7028a1ec489616d08e","### Y3000G-PRO 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","6f40de8ff11cd0270fd6523a15bfe29f631ebce21eed97841bf257f49a130d83","### Q3S 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","89cc09caccab2da22aa5611db804e4c2600ee2efba06d3192a82afd63ade8e85","### Q6000 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","98be30baba71499c1bead6dd4e7ca45073b04ca2a804c1ef6ce6f0176390dafe","### Q3000 4.0.318 Build{build}","来源：官方 4.x 版本接口"]] -->
+<!-- ikuai-sources:[["官方设备","1f3e00cf1a8f821b2446ca7ff231a1815ae476b686c05f7028a1ec489616d08e","### Y3000G-PRO 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","456be6aea79a2f42abd0e240b3d9efbaa0fd1988a05efe3783ae5bc82d411b7e","### Y6000G-PRO 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","6f40de8ff11cd0270fd6523a15bfe29f631ebce21eed97841bf257f49a130d83","### Q3S 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","89cc09caccab2da22aa5611db804e4c2600ee2efba06d3192a82afd63ade8e85","### Q6000 4.0.318 Build{build}","来源：官方 4.x 版本接口"],["官方设备","98be30baba71499c1bead6dd4e7ca45073b04ca2a804c1ef6ce6f0176390dafe","### Q3000 4.0.318 Build{build}","来源：官方 4.x 版本接口"]] -->
 
 > 优化：<br>
 > 1、兼容部分安卓手机在移动端页面上的适配性；<br>

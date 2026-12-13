@@ -20,6 +20,12 @@ def notes_only(base):
     records=json.loads(path.read_bytes())['records']
     return [(r['list'],r['version']) for r in records]
 
+def channel_of(name):
+    """文件名里的通道段：beta/alpha 为测试版，正式版返回空串。"""
+    m=re.search(r'_(beta|alpha)_',name,re.I)
+    return m[1].lower() if m else ''
+CHANNEL_RANK={'':0,'beta':1,'alpha':2}
+
 def version_lines(archive,official,documented=()):
     names={e['filename'] for e in archive}|{name for name,_ in official}
     lists={Path(p):set() for p in PC_LISTS.values()}
@@ -30,13 +36,15 @@ def version_lines(archive,official,documented=()):
         version=v[1]
         model=device_model(name)
         path=Path('devices')/(model+'.txt') if model else Path(PC_LISTS[(version[0],'enterprise' if '_enterprise_' in name.lower() else 'free')])
-        lists.setdefault(path,set()).add((tuple(map(int,version.split('.'))),b[1]))
+        lists.setdefault(path,set()).add((tuple(map(int,version.split('.'))),b[1],channel_of(name)))
     for filename,build in documented:
-        match=re.fullmatch(r'([34]\.\d+\.\d+)_Build(\d{12})',build)
+        match=re.fullmatch(r'([34]\.\d+\.\d+)(?:_(beta|alpha))?_Build(\d{12})',build)
         if filename not in PC_LISTS.values() or not match:
             raise ValueError('Malformed release-note-only record')
-        lists[Path(filename)].add((tuple(map(int,match[1].split('.'))),match[2]))
-    return {p:''.join('.'.join(map(str,v))+'_Build'+b+'\n' for v,b in sorted(rows,reverse=True)).encode()
+        lists[Path(filename)].add((tuple(map(int,match[1].split('.'))),match[3],match[2] or ''))
+    # 版本倒序 → Build 倒序 → 同一 Build 正式版优先（-rank 让 '' 排在 beta/alpha 前）
+    return {p:''.join('.'.join(map(str,v))+('_'+c if c else '')+'_Build'+b+'\n'
+                      for v,b,c in sorted(rows,key=lambda r:(r[0],r[1],-CHANNEL_RANK[r[2]]),reverse=True)).encode()
             for p,rows in lists.items()}
 
 def write(path,data):
